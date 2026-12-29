@@ -7,7 +7,11 @@
    <section class="slide">
       <div class="slider-container">
          <ul class="slider-wrapper" id="slider">
+            <!-- 2027 New Year slide -->
             <li class="slide-current">
+               <img class="banner-image1" src="images/newyear2027.jpg" alt="Happy New Year 2027" style="object-fit: contain; background: #3a1a06;">
+            </li>
+            <li>
                <img class="banner-image1" src="images/slide1.jpg" alt="Banner">
                <div class="capa">
                   <div class="captionarea">

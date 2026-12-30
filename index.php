@@ -10,8 +10,8 @@
             <!-- 2027 New Year slide -->
             <li class="slide-current">
                <picture style="display: contents;">
-                  <source media="(max-width: 767px)" srcset="images/newyear2027-mobile.jpg">
-                  <img class="banner-image1" src="images/newyear2027.jpg" alt="Happy New Year 2027" style="object-fit: cover; background: #3a1a06; filter: none;">
+                  <source media="(max-width: 767px)" srcset="images/Golden%20New%20Year%20Skyline%202027.webp">
+                  <img class="banner-image1" src="images/newyear2027_2480x733.webp" alt="Happy New Year 2027" style="object-fit: cover; background: #3a1a06; filter: none;">
                </picture>
             </li>
             <li>
